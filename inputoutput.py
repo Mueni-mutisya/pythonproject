@@ -1,0 +1,6 @@
+name=input("Enter your name:")
+print(f"Hello welcome{name}")
+age=int(input("Enter your age:"))
+print(f"Your age is {age}")
+yob=int(input("Enter your yob:"))
+print(f"Your miaka is {2026-yob}")
